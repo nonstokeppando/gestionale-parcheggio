@@ -1,0 +1,179 @@
+/* Stile semplice ma più curato */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #1f2937;
+}
+
+.contenitore {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+.sottotitolo {
+    color: #64748b;
+    margin-top: 0;
+}
+
+.scheda {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.form-griglia {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    align-items: end;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 11px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button.secondario {
+    background: #dc2626;
+    margin-top: 12px;
+}
+
+button.secondario:hover {
+    background: #b91c1c;
+}
+
+.nota {
+    color: #b45309;
+    font-size: 14px;
+}
+
+.statistiche {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.stat-box {
+    background: white;
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.stat-box span {
+    display: block;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.stat-box strong {
+    display: block;
+    font-size: 26px;
+    margin-top: 5px;
+}
+
+.piano {
+    margin-bottom: 25px;
+}
+
+.posti {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.posto {
+    width: 48px;
+    height: 48px;
+    line-height: 48px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.libero {
+    background: #16a34a;
+}
+
+.occupato {
+    background: #dc2626;
+}
+
+.legenda {
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+}
+
+.quadrato {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    vertical-align: middle;
+}
+
+.verde {
+    background: #16a34a;
+}
+
+.rosso {
+    background: #dc2626;
+}
+
+.due-colonne {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+th {
+    background: #f8fafc;
+}
